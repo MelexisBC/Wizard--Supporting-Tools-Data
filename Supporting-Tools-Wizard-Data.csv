@@ -1,4 +1,4 @@
-;Type;Status;PRODUCT;Package;Part number;Production HW;Production HW weblink;ICs per product;PTC-05 revision;PTC-05 link;PTC-05 PSF rev;PTC-04 DB;PTC-04 weblink
+;Type;Status;PRODUCT;Package;Part number;Production HW;Production HW weblink;ICs per product;PTC-05 revision;PTC-05 link;PTC-05 PSF status;PTC-04 DB;PTC-04 weblink
 Current sensor;CONVENTIONAL HALL;Production;MLX91211;;;PTC;https://www.melexis.com/ptc;;;;;;
 Current sensor;CONVENTIONAL HALL;Production;MLX91211;TO92-3L;MLX91211LUA-ABA-500;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Hall05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91211;TO92-3L;MLX91211LUA-ABA-510;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Hall05;https://www.melexis.com/ptc-04
@@ -609,9 +609,9 @@ Pressure Sensor;Triphibian®;Production;MLX90830;SOIC-16 cavity up;MLX90830-LXZ-
 Pressure Sensor;Triphibian®;Production;MLX90830;SOIC-16 cavity up;MLX90830-LXZ-BAH-004;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90830;SOIC-16 cavity up;MLX90830-LXZ-BAG-005;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90833;;;PTC;https://www.melexis.com/ptc;;;;;;
-Pressure Sensor;Triphibian®;Production;MLX90833;SOIC-16 cavity up;MLX90833-LXZ-BAE-007;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;v1.7.0;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Pressure Sensor;Triphibian®;Production;MLX90833;SOIC-16 cavity up;MLX90833-LXZ-BAF-008;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;v1.7.0;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Pressure Sensor;Triphibian®;Production;MLX90833;SOIC-16 cavity up;MLX90833-LXZ-BAG-010;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;v1.7.0;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+Pressure Sensor;Triphibian®;Production;MLX90833;SOIC-16 cavity up;MLX90833-LXZ-BAE-007;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+Pressure Sensor;Triphibian®;Production;MLX90833;SOIC-16 cavity up;MLX90833-LXZ-BAF-008;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+Pressure Sensor;Triphibian®;Production;MLX90833;SOIC-16 cavity up;MLX90833-LXZ-BAG-010;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90834;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;Triphibian®;Production;MLX90834;SOIC-16 cavity down;MLX90834-LXG-DAH-003;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90834;SOIC-16 cavity down;MLX90834-LXG-DAF-004;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
