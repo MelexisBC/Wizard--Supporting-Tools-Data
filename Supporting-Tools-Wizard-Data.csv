@@ -1,5 +1,5 @@
 ;Type;Status;PRODUCT;Package;Part number;Production HW;Production HW weblink;ICs per product;PTC-05 revision;PTC-05 link;PTC-05 PSF status;PTC-04 DB;PTC-04 weblink
-Current sensor;CONVENTIONAL HALL;Production;MLX91211;;;PTC;https://www.melexis.com/ptc;;;;;;
+Current sensor;CONVENTIONAL HALL;;MLX91211;;;PTC;https://www.melexis.com/ptc;;;;;;
 Current sensor;CONVENTIONAL HALL;Production;MLX91211;TO92-3L;MLX91211LUA-ABA-500;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91211;TO92-3L;MLX91211LUA-ABA-510;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91211;TO92-3L;MLX91211LUA-ABA-520;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
@@ -12,19 +12,19 @@ Current sensor;CONVENTIONAL HALL;Production;MLX91211;TO92-3L;MLX91211LUA-ABT-530
 Current sensor;CONVENTIONAL HALL;Production;MLX91211;TO92-3L;MLX91211LUA-ABT-540;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91211;TSOT-3L;MLX91211LSE-ABA-510;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91211;TSOT-3L;MLX91211LSE-ABA-310;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
-Current sensor;IMC-HALL®;Production;MLX91208;;;PTC;https://www.melexis.com/ptc;;;;;;
+Current sensor;IMC-HALL®;;MLX91208;;;PTC;https://www.melexis.com/ptc;;;;;;
 Current sensor;IMC-HALL®;Production;MLX91208;SOIC-8;MLX91208LDC-CAL-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91208;SOIC-8;MLX91208LDC-CAH-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91208;SOIC-8;MLX91208LDC-CAV-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91208;SOIC-8;MLX91208LDC-CAV-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
-Current sensor;CONVENTIONAL HALL;Production;MLX91209;;;PTC;https://www.melexis.com/ptc;;;;;;
+Current sensor;CONVENTIONAL HALL;;MLX91209;;;PTC;https://www.melexis.com/ptc;;;;;;
 Current sensor;CONVENTIONAL HALL;Production;MLX91209;SIP4-VA;MLX91209LVA-CAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91209;SIP4-VA;MLX91209LVA-CAA-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91209;SIP4-VA;MLX91209LVA-CAA-002;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91209;SIP4-VA;MLX91209LVA-CAA-003;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91209;SIP4-VA;MLX91209LVA-CAA-005;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91209;SIP4-VA;MLX91209LVA-CAA-006;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
-Current sensor;IMC-HALL®;Production;MLX91216;;;PTC;https://www.melexis.com/ptc;;;;;;
+Current sensor;IMC-HALL®;;MLX91216;;;PTC;https://www.melexis.com/ptc;;;;;;
 Current sensor;IMC-HALL®;Production;MLX91216;SOIC-8;MLX91216LDC-ACH-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91216;SOIC-8;MLX91216LDC-ACV-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91216;SOIC-8;MLX91216LDC-ACV-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
@@ -32,7 +32,7 @@ Current sensor;IMC-HALL®;Production;MLX91216;SOIC-8;MLX91216LDC-ACV-002;PTC;htt
 Current sensor;IMC-HALL®;Production;MLX91216;SOIC-8;MLX91216LDC-ACX-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91216;SOIC-8;MLX91216LDC-ACX-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91216;SOIC-8;MLX91216LDC-ACX-002;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
-Current sensor;CONVENTIONAL HALL;Production;MLX91217;;;PTC;https://www.melexis.com/ptc;;;;;;
+Current sensor;CONVENTIONAL HALL;;MLX91217;;;PTC;https://www.melexis.com/ptc;;;;;;
 Current sensor;CONVENTIONAL HALL;Production;MLX91217;SIP4-VA;MLX91217LVA-ACA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91217;SIP4-VA;MLX91217LVA-ACA-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91217;SIP4-VA;MLX91217LVA-ACA-002;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
@@ -41,7 +41,7 @@ Current sensor;CONVENTIONAL HALL;Production;MLX91217;SIP4-VA;MLX91217LVA-ACA-005
 Current sensor;CONVENTIONAL HALL;Production;MLX91217;SIP4-VA;MLX91217LVA-ACA-006;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91217;SIP4-VA - THT 2.54;MLX91217LVA-ACJ-008;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91217;SIP4-VA - SMD TFT4K1;MLX91217LVA-ACZ-008;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
-Current sensor;IMC-HALL®;Production;MLX91218;;;PTC;https://www.melexis.com/ptc;;;;;;
+Current sensor;IMC-HALL®;;MLX91218;;;PTC;https://www.melexis.com/ptc;;;;;;
 Current sensor;IMC-HALL®;Production;MLX91218;SOIC-8;MLX91218LDC-AFL-500;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91218;SOIC-8;MLX91218LDC-ARV-500;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91218;SOIC-8;MLX91218LDC-ARV-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
@@ -51,77 +51,77 @@ Current sensor;IMC-HALL®;Production;MLX91218;SOIC-8;MLX91218LDC-AFV-204;PTC;htt
 Current sensor;IMC-HALL®;Production;MLX91218;SOIC-8;MLX91218LDC-ARX-501;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91218;SOIC-8;MLX91218LDC-ARX-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;IMC-HALL®;Production;MLX91218;SOIC-8;MLX91218LDC-ARX-301;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
-Current sensor;CONVENTIONAL HALL;Production;MLX91219;;;PTC;https://www.melexis.com/ptc;;;;;;
+Current sensor;CONVENTIONAL HALL;;MLX91219;;;PTC;https://www.melexis.com/ptc;;;;;;
 Current sensor;CONVENTIONAL HALL;Production;MLX91219;SIP4-VA;MLX91219LVA-AAA-500;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91219;SIP4-VA;MLX91219LVA-AAA-501;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91219;SOIC-8;MLX91219LDC-ARA-501;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91219;SIP4-VA;MLX91219LVA-AAA-502;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91219;SIP4-VA;MLX91219LVA-AAA-503;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
 Current sensor;CONVENTIONAL HALL;Production;MLX91219;SIP4-VA - STD4;MLX91219LVA-AAT-505;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL05;https://www.melexis.com/ptc-04
-Current sensor;IVT - CONVENTIONAL HALL;Production;MLX91230;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
+Current sensor;IVT - CONVENTIONAL HALL;;MLX91230;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
 Current sensor;IVT - CONVENTIONAL HALL;Production;MLX91230;SOIC-8;MLX91230KDC-BBA-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
 Current sensor;IVT - CONVENTIONAL HALL;Production;MLX91230;SOIC-8;MLX91230KDC-BBA-100;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
 Current sensor;IVT - CONVENTIONAL HALL;Production;MLX91230;SOIC-8;MLX91230KDC-BBC-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
 Current sensor;IVT - CONVENTIONAL HALL;Production;MLX91230;SOIC-8;MLX91230KDC-BBC-100;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
-Current sensor;IVT - SHUNT;Production;MLX91231;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
+Current sensor;IVT - SHUNT;;MLX91231;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
 Current sensor;IVT - SHUNT;Production;MLX91231;SOIC-8;MLX91231KDC-BBA-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
 Current sensor;IVT - SHUNT;Production;MLX91231;SOIC-8;MLX91231KDC-BBC-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
-Current sensor;CORELESS EXTERNAL PRIMARY;Development;MLX91235;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
+Current sensor;CORELESS EXTERNAL PRIMARY;;MLX91235;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
 Current sensor;CORELESS EXTERNAL PRIMARY;Development;MLX91235;SOIC-8;MLX91235HDC-BAA-500;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
 Current sensor;CORELESS EXTERNAL PRIMARY;Development;MLX91235;SOIC-8;MLX91235HDC-BAA-300;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
 Current sensor;CORELESS EXTERNAL PRIMARY;Development;MLX91235;SOIC-8;MLX91235HDD-BAA-500;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
 Current sensor;CORELESS EXTERNAL PRIMARY;Development;MLX91235;SOIC-8;MLX91235HDD-BAA-300;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
-Current sensor;CONVENTIONAL HALL;Development;MLX91241;;;PTC;https://www.melexis.com/ptc;;;;;;
+Current sensor;CONVENTIONAL HALL;;MLX91241;;;PTC;https://www.melexis.com/ptc;;;;;;
 Current sensor;CONVENTIONAL HALL;Development;MLX91241;SIP4-VB;MLX91241KVB-ACA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;Only released on PTC-05;
 Current sensor;CONVENTIONAL HALL;Development;MLX91241;SIP4-VB;MLX91241KVB-ACA-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;Only released on PTC-05;
-L&S;3-wire;Production;MLX92232;;;PTC;https://www.melexis.com/ptc;;;;;;
-L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;VA;MLX92232LVA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-002;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-002;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-003;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-003;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-201;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-202;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-203;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;2-wire;Production;MLX92242;;;PTC;https://www.melexis.com/ptc;;;;;;
+L&S;3-wire;;MLX92232;;;PTC;https://www.melexis.com/ptc;;;;;;
+L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;VA;MLX92232LVA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-002;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-002;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-003;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-003;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-201;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-202;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-203;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;2-wire;;MLX92242;;;PTC;https://www.melexis.com/ptc;;;;;;
 L&S;2-wire;Production;MLX92242;UA;MLX92242LUA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
 L&S;2-wire;Production;MLX92242;TSOT-3L;MLX92242LSE-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
 L&S;2-wire;Production;MLX92242;UA;MLX92242LUA-AAA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
 L&S;2-wire;Production;MLX92242;TSOT-3L;MLX92242LSE-AAA-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
 L&S;2-wire;Production;MLX92242;UA;MLX92242LUA-AAA-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92292;;;PTC;https://www.melexis.com/ptc;;;;;;
-L&S;3-wire;Production;MLX92292;TSOT-3L;MLX92292LSE-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-922xx|PTC04-DB-HALL06 ;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92292;UA;MLX92292LUA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-922xx|PTC04-DB-HALL06 ;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92292;TSOT-3L;MLX92292LSE-AAA-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-922xx|PTC04-DB-HALL06 ;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92292;SOIC-8;MLX92292LDC-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-922xx|PTC04-DB-HALL06 ;https://www.melexis.com/ptc-04
-L&S;3-wire;Production;MLX92292;TSOT-3L;MLX92292LSE-AAA-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-922xx|PTC04-DB-HALL06 ;https://www.melexis.com/ptc-04
-L&S;2-wire;Production;MLX92344;;;PTC;https://www.melexis.com/ptc;;;;;;
-L&S;2-wire;Production;MLX92344;UA;MLX92344LUA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;2-wire;Production;MLX92344;UA;MLX92344LUA-AAA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;2-wire;Production;MLX92344;TSOT-3L;MLX92344LSE-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;2-wire;Production;MLX92342;;;PTC;https://www.melexis.com/ptc;;;;;;
-L&S;2-wire;Production;MLX92342;TSOT-3L;MLX92342LSE-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;2-wire;Production;MLX92342;UA;MLX92342LUA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;2-wire;Production;MLX92342;UA;MLX92342LUA-AAA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;2-wire;Production;MLX92342;UA;MLX92342LUA-AAA-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;2-wire;Production;MLX92342;UA;MLX92342LUA-AAA-101;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;2-wire;Production;MLX92342;UA;MLX92342LUA-AAA-102;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;4-wire;Production;MLX92352;;;PTC;https://www.melexis.com/ptc;;;;;;
-L&S;4-wire;Production;MLX92352;VA;MLX92352LVA-BAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;4-wire;Production;MLX92352;TSOT-5L;MLX92352LSE-BAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;3-4-6 wire;Production;MLX92362;;;PTC;https://www.melexis.com/ptc;;;;;;
-L&S;3-4-6 wire;Production;MLX92362;TSOT-6L;MLX92362LSE-ABA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q2/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-L&S;2-wire;Engineering;MLX92442;;;PTC;https://www.melexis.com/ptc;;;;;;
-L&S;2-wire;Engineering;MLX92442;SOIC-8;MLX92442LDC-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;2-wire;Engineering;MLX92442;VK;MLX92442LVK-AAA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-L&S;2-wire;Engineering ;MLX92442;VK;MLX92442LVK-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90316;;;PTC;https://www.melexis.com/ptc;;;;;;
+L&S;3-wire;;MLX92292;;;PTC;https://www.melexis.com/ptc;;;;;;
+L&S;3-wire;Production;MLX92292;TSOT-3L;MLX92292LSE-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx|PTC04-DB-HALL06 ;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92292;UA;MLX92292LUA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx|PTC04-DB-HALL06 ;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92292;TSOT-3L;MLX92292LSE-AAA-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx|PTC04-DB-HALL06 ;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92292;SOIC-8;MLX92292LDC-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx|PTC04-DB-HALL06 ;https://www.melexis.com/ptc-04
+L&S;3-wire;Production;MLX92292;TSOT-3L;MLX92292LSE-AAA-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-922xx|PTC04-DB-HALL06 ;https://www.melexis.com/ptc-04
+L&S;2-wire;;MLX92344;;;PTC;https://www.melexis.com/ptc;;;;;;
+L&S;2-wire;Production;MLX92344;UA;MLX92344LUA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;2-wire;Production;MLX92344;UA;MLX92344LUA-AAA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;2-wire;Production;MLX92344;TSOT-3L;MLX92344LSE-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;2-wire;;MLX92342;;;PTC;https://www.melexis.com/ptc;;;;;;
+L&S;2-wire;Production;MLX92342;TSOT-3L;MLX92342LSE-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;2-wire;Production;MLX92342;UA;MLX92342LUA-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;2-wire;Production;MLX92342;UA;MLX92342LUA-AAA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;2-wire;Production;MLX92342;UA;MLX92342LUA-AAA-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;2-wire;Production;MLX92342;UA;MLX92342LUA-AAA-101;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;2-wire;Production;MLX92342;UA;MLX92342LUA-AAA-102;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;4-wire;;MLX92352;;;PTC;https://www.melexis.com/ptc;;;;;;
+L&S;4-wire;Production;MLX92352;VA;MLX92352LVA-BAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;4-wire;Production;MLX92352;TSOT-5L;MLX92352LSE-BAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;3-4-6 wire;;MLX92362;;;PTC;https://www.melexis.com/ptc;;;;;;
+L&S;3-4-6 wire;Production;MLX92362;TSOT-6L;MLX92362LSE-ABA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
+L&S;2-wire;;MLX92442;;;PTC;https://www.melexis.com/ptc;;;;;;
+L&S;2-wire;Engineering;MLX92442;SOIC-8;MLX92442LDC-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;2-wire;Engineering;MLX92442;VK;MLX92442LVK-AAA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+L&S;2-wire;Engineering ;MLX92442;VK;MLX92442LVK-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
+Hall;Mainstream;;MLX90316;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;Production;MLX90316;SOIC-8;MLX90316SDC-BCG-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90316;SOIC-8;MLX90316EDC-BCG-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90316;SOIC-8;MLX90316KDC-BCG-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
@@ -142,7 +142,7 @@ Hall;Mainstream;Production;MLX90316;TSSOP-16;MLX90316LGO-BDG-100;PTC;https://www
 Hall;Mainstream;Production;MLX90316;TSSOP-16;MLX90316LGO-BDG-102;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90316;SOIC-8;MLX90316LDC-BDG-102;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90316;SOIC-8;MLX90316LDC-BCS-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90333;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90333;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;Production;MLX90333;SOIC-8;MLX90333SDC-BCH-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90333;SOIC-8;MLX90333EDC-BCH-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90333;SOIC-8;MLX90333EDC-BCH-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
@@ -162,10 +162,10 @@ Hall;Mainstream;Production;MLX90333;TSSOP-16;MLX90333KGO-BCT-000;PTC;https://www
 Hall;Mainstream;Production;MLX90333;TSSOP-16;MLX90333LGO-BCH-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90333;TSSOP-16;MLX90333LGO-BCH-100;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90333;TSSOP-16;MLX90333LGO-BCT-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90324;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90324;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;Production;MLX90324;SOIC-8;MLX90324LDC-DBO-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90324;TSSOP-16;MLX90324LGO-DBO-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90340;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90340;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;Production;MLX90340;TSSOP-16;MLX90340LGO-AAA-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90340;SOIC-8;MLX90340LDC-AAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90340;TSSOP-16;MLX90340EGO-AAA-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
@@ -179,14 +179,14 @@ Hall;Mainstream;Production;MLX90340;SOIC-8;MLX90340SDC-AAA-100;PTC;https://www.m
 Hall;Mainstream;Production;MLX90340;SOIC-8;MLX90340SDC-AAA-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90340;SOIC-8;MLX90340SDC-AAA-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90340;SOIC-8;MLX90340SDC-AAA-400;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-90316;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90363;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
+Hall;Mainstream;;MLX90363;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
 Hall;Mainstream;Production;MLX90363;SOIC-8;MLX90363EDC-ABB-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Mainstream;Production;MLX90363;TSSOP-16;MLX90363EGO-ABB-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Mainstream;Production;MLX90363;SOIC-8;MLX90363KDC-ABB-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Mainstream;Production;MLX90363;TSSOP-16;MLX90363KGO-ABB-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Mainstream;Production;MLX90363;SOIC-8;MLX90363LDC-ABB-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Mainstream;Production;MLX90363;TSSOP-16;MLX90363LGO-ABB-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
-Hall;Mainstream;NRFND;MLX90364;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90364;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;NRFND;MLX90364;DMP-4;MLX90364LVS-ADB-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;NRFND;MLX90364;DMP-4;MLX90364LVS-ADB-201;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;NRFND;MLX90364;DMP-4;MLX90364LVS-ADB-203;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -235,7 +235,7 @@ Hall;Mainstream;Production;MLX90364;DMP-4;MLX90364LVS-AEE-200;PTC;https://www.me
 Hall;Mainstream;NRFND;MLX90364;DMP-4;MLX90364LVS-AEE-201;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90364;DMP-4;MLX90364LVS-AEE-203;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90364;DMP-4;MLX90364LVS-AEE-208;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Mainstream;NRFND;MLX90365;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90365;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;NRFND;MLX90365;SOIC-8;MLX90365EDC-ABD-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;NRFND;MLX90365;TSSOP-16;MLX90365EGO-ABD-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;NRFND;MLX90365;SOIC-8;MLX90365KDC-ABD-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -254,7 +254,7 @@ Hall;Mainstream;Production;MLX90365;TSSOP-16;MLX90365LGO-ACD-000;PTC;https://www
 Hall;Mainstream;Production;MLX90365;SOIC-8;MLX90365LDC-ACD-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90365;SOIC-8;MLX90365LDC-ACE-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90365;TSSOP-16;MLX90365LGO-ACE-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Mainstream;NRFND;MLX90366;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90366;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;NRFND;MLX90366;DMP-4;MLX90366LVS-ADS-250;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;NRFND;MLX90366;DMP-4;MLX90366LVS-ADS-251;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;NRFND;MLX90366;DMP-4;MLX90366LVS-ADS-253;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -279,7 +279,7 @@ Hall;Mainstream;Production;MLX90366;DMP-4;MLX90366LVS-AEU-468;PTC;https://www.me
 Hall;Mainstream;Production;MLX90366;DMP-4;MLX90366LVS-AEX-250;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90366;DMP-4;MLX90366LVS-AEX-253;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90366;DMP-4;MLX90366LVS-AEX-258;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Mainstream;NRFND;MLX90367;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90367;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;NRFND;MLX90367;SOIC-8;MLX90367EDC-ABU-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;NRFND;MLX90367;SOIC-8;MLX90367KDC-ABU-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;NRFND;MLX90367;SOIC-8;MLX90367LDC-ABU-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -300,7 +300,7 @@ Hall;Mainstream;Production;MLX90367;SOIC-8;MLX90367LDC-ACV-000;PTC;https://www.m
 Hall;Mainstream;Production;MLX90367;TSSOP-16;MLX90367LGO-ACV-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90367;SOIC-8;MLX90367LDC-ACX-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90367;TSSOP-16;MLX90367LGO-ACX-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316|PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Performance;Production;MLX90371;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Performance;;MLX90371;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Performance;Production;MLX90371;SOIC-8;MLX90371GDC-BCC-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90371;SOIC-8;MLX90371GDC-BCC-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90371;SOIC-8;MLX90371GDC-BCC-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -332,7 +332,7 @@ Hall;Performance;Production;MLX90371;DMP-4;MLX90371GVS-BCC-303;PTC;https://www.m
 Hall;Performance;Production;MLX90371;DMP-4;MLX90371GVS-BCC-353;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90371;DMP-4;MLX90371GVS-BCC-308;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90371;DMP-4;MLX90371GVS-BCC-358;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Performance;Production;MLX90372;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Performance;;MLX90372;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Performance;Production;MLX90372;SOIC-8;MLX90372GDC-ACC-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90372;TSSOP-16;MLX90372GGO-ACC-200;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90372;TSSOP-16;MLX90372GGO-ACC-300;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -365,7 +365,7 @@ Hall;Performance;Production;MLX90372;DMP-4;MLX90372GVS-ADE-310;PTC;https://www.m
 Hall;Performance;NRFND;MLX90372;DMP-4;MLX90372GVS-ADE-311;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90372;DMP-4;MLX90372GVS-ADE-313;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90372;DMP-4;MLX90372GVS-ADE-318;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Performance;Production;MLX90373;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Performance;;MLX90373;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Performance;Production;MLX90373;DMP-4;MLX90373KVS-ABA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90373;DMP-4;MLX90373KVS-ABA-103;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90373;DMP-4;MLX90373KVS-ABA-108;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -374,7 +374,7 @@ Hall;Performance;Production;MLX90373;DMP-4;MLX90373KVS-ABA-303;PTC;https://www.m
 Hall;Performance;Production;MLX90373;DMP-4;MLX90373KVS-ABA-308;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90373;TSSOP-16;MLX90373KGO-ABA-300;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90373;SOIC-8;MLX90373KDC-ABA-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Performance;Production;MLX90374;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Performance;;MLX90374;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Performance;Production;MLX90374;SOIC-8;MLX90374GDC-ABB-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90374;SOIC-8;MLX90374GDC-ABB-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90374;DMP-4;MLX90374GVS-ABB-200;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -390,7 +390,7 @@ Hall;Performance;Production;MLX90374;DMP-4;MLX90374GVS-ABC-200;PTC;https://www.m
 Hall;Performance;Production;MLX90374;DMP-4;MLX90374GVS-ABC-207;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90374;DMP-4;MLX90374GVS-ABC-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90374;DMP-4;MLX90374GVS-ABC-307;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Performance;Production;MLX90376;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Performance;;MLX90376;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Performance;Production;MLX90376;SMP-4;MLX90376GVD-ABA-110;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90376;SMP-4;MLX90376GVD-ABA-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90376;SMP-4;MLX90376GVD-ABA-310;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -403,7 +403,7 @@ Hall;Performance;Production;MLX90376;TSSOP-16 (EP);MLX90376GGO-ABA-600;PTC;https
 Hall;Performance;Production;MLX90376;TSSOP-16 (EP);MLX90376GGO-ABA-630;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90376;TSSOP-16 (EP);MLX90376GGO-ADA-680;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90376;SOIC-8;MLX90376GDC-ADA-680;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Performance;Production;MLX90377;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Performance;;MLX90377;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Performance;Production;MLX90377;SOIC-8;MLX90377GDC-ADB-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90377;SOIC-8;MLX90377GDC-ADB-310;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90377;SOIC-8;MLX90377GDC-ADB-330;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -433,12 +433,12 @@ Hall;Performance;Production;MLX90377;SMP-3;MLX90377GVE-ADB-300;PTC;https://www.m
 Hall;Performance;Production;MLX90377;SMP-3;MLX90377GVE-ADB-310;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90377;SMP-3;MLX90377GVE-ADB-330;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90377;SMP-3;MLX90377GVE-ADB-510;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Performance;Production;MLX90378;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Performance;;MLX90378;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Performance;Production;MLX90378;SOIC-8;MLX90378GDC-ABJ-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90378;TSSOP-16;MLX90378GGO-ABJ-300;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90378;DMP-4;MLX90378GVS-ABJ-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Performance;Production;MLX90378;DMP-4;MLX90378GVS-ABJ-307;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90421;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90421;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;Production;MLX90421;SOIC-8;MLX90421GDC-ADC-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90421;TSSOP-16;MLX90421GGO-ADC-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90421;DMP-4;MLX90421GVS-ADC-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -446,7 +446,7 @@ Hall;Mainstream;Production;MLX90421;DMP-4;MLX90421GVS-ADC-003;PTC;https://www.me
 Hall;Mainstream;Production;MLX90421;DMP-4;MLX90421GVS-ADC-008;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90421;SMP-3;MLX90421GVE-ADC-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90421;SMP-4;MLX90421GVD-ADC-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90422;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90422;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;Production;MLX90422;SOIC-8;MLX90422GDC-ADD-030;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90422;TSSOP-16;MLX90422GGO-ADD-030;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90422;DMP-4;MLX90422GVS-ADD-030;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -454,15 +454,15 @@ Hall;Mainstream;Production;MLX90422;DMP-4;MLX90422GVS-ADD-033;PTC;https://www.me
 Hall;Mainstream;Production;MLX90422;DMP-4;MLX90422GVS-ADD-038;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90422;SMP-3;MLX90422GVE-ADD-030;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90422;SMP-4;MLX90422GVD-ADD-030;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90423;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90423;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;Production;MLX90423;SOIC-8;MLX90423GDC-ACA-230;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90423;TSSOP-16;MLX90423GGO-ACA-230;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90423;SMP-3;MLX90423GVE-ACA-230;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90423;TSSOP-16;MLX90423GGO-ACA-430;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90424;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90424;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;Production;MLX90424;TSSOP-16;MLX90424LGO-ACA-230;PTC;https://www.melexis.com/ptc;3;PTC-05-003;https://www.melexis.com/ptc-05;Released;;
 Hall;Mainstream;Production;MLX90424;TSSOP-16;MLX90424LGO-ACA-430;PTC;https://www.melexis.com/ptc;3;PTC-05-003;https://www.melexis.com/ptc-05;Released;;
-Hall;Mainstream;Production;MLX90425;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90425;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;Production;MLX90425;SOIC-8;MLX90425GDC-ABA-600;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90425;SMP-3;MLX90425GVE-ABA-600;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90425;DMP-4;MLX90425GVS-ABA-600;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
@@ -470,30 +470,30 @@ Hall;Mainstream;Production;MLX90425;DMP-4;MLX90425GVS-ABA-603;PTC;https://www.me
 Hall;Mainstream;Production;MLX90425;DMP-4;MLX90425GVS-ABA-608;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90425;TSSOP-16 (EP);MLX90425GGO-BAA-600;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90425;SMP-4;MLX90425GVD-BAA-600;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Released;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90426;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Mainstream;;MLX90426;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Mainstream;Production;MLX90426;SOIC-8;MLX90426GDC-ACB-630;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90426;SMP-3;MLX90426GVE-ACB-630;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90426;TSSOP-16 (EP);MLX90426GGO-BAB-630;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Hall;Mainstream;Production;MLX90426;SMP-4;MLX90426GVD-BAB-630;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Hall;Mainstream;Production;MLX90427;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
+Hall;Mainstream;;MLX90427;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
 Hall;Mainstream;Production;MLX90427;SOIC-8;MLX90427GDC-AAC-900;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Mainstream;Production;MLX90427;TSSOP-16;MLX90427GGO-AAC-300;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Mainstream;Production;MLX90427;SOIC-8;MLX90427SDC-AAC-300;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
-Hall;Resolver;Production;MLX90381;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
+Hall;Resolver;;MLX90381;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
 Hall;Resolver;Production;MLX90381;DFN-6;MLX90381GLW-ACA-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Resolver;Production;MLX90381;DFN-6;MLX90381GLW-ACA-100;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Resolver;Production;MLX90381;DFN-6;MLX90381GLW-BAA-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Resolver;Production;MLX90381;DFN-6;MLX90381GLW-BAA-100;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
-Hall;Encoder;Production;MLX90382;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
+Hall;Encoder;;MLX90382;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
 Hall;Encoder;Production;MLX90382;QFN-24;MLX90382LLW-ABA-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Encoder;Production;MLX90382;QFN-24;MLX90382LLW-ABA-010;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Encoder;Production;MLX90382;QFN-24;MLX90382LLW-ABA-100;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Encoder;Production;MLX90382;QFN-24;MLX90382LLW-ABA-600;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
-Hall;Encoder;Production;MLX90384;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
+Hall;Encoder;;MLX90384;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
 Hall;Encoder;Production;MLX90384;TSSOP-16;MLX90384SGO-0AA-001;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Encoder;Production;MLX90384;TSSOP-16;MLX90384SGO-0AA-002;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Encoder;Production;MLX90384;TSSOP-16;MLX90384SGO-0AA-003;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
-Hall;Linear Hall;Production;MLX90251;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Linear Hall;;MLX90251;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Linear Hall;Production;MLX90251;SIP-4 VA;MLX90251EVA-FAA-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL01;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90251;SIP-4 VA;MLX90251EVA-FAA-101;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL01;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90251;SIP-4 VA;MLX90251EVA-FAA-201;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL01;melexis.com/ptc-04
@@ -502,17 +502,17 @@ Hall;Linear Hall;Production;MLX90251;SIP-4 VA;MLX90251LVA-FAA-001;PTC;https://ww
 Hall;Linear Hall;Production;MLX90251;SIP-4 VA;MLX90251LVA-FAA-101;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL01;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90251;SIP-4 VA;MLX90251LVA-FAA-201;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL01;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90251;SIP-4 VA;MLX90251LVA-FAA-301;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL01;melexis.com/ptc-04
-Hall;Linear Hall;Production;MLX90288;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Linear Hall;;MLX90288;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Linear Hall;Production;MLX90288;SOIC-8;MLX90288SDC-CAB-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90288;SOIC-8;MLX90288KDC-CAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90288;SOIC-8;MLX90288LDC-CAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90288;SOIC-8;MLX90288LDC-DAA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90288;TSSOP-14;MLX90288LGO-CAB-002;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;melexis.com/ptc-04
-Hall;Linear Hall;Production;MLX90291;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Linear Hall;;MLX90291;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Linear Hall;Production;MLX90291;SOIC-8;MLX90291KDC-BCA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL03;melexis.com/ptc-04
-Hall;Linear Hall;Production;MLX90292;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Linear Hall;;MLX90292;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Linear Hall;Production;MLX90292;TSSOP-16;MLX90292LGO-CAE-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL03|PTC04-DB-HALL04;melexis.com/ptc-04
-Hall;Linear Hall;Production;MLX90293;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Linear Hall;;MLX90293;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Linear Hall;Production;MLX90293;SOIC-8;MLX90293EDC-ADM-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90293;SOIC-8;MLX90293LDC-ADM-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90293;TSSOP-16;MLX90293EGO-ADM-000;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316;melexis.com/ptc-04
@@ -521,7 +521,7 @@ Hall;Linear Hall;Production;MLX90293;SOIC-8;MLX90293EDC-ADM-100;PTC;https://www.
 Hall;Linear Hall;Production;MLX90293;SOIC-8;MLX90293LDC-ADM-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90293;TSSOP-16;MLX90293EGO-ADM-100;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX90293;TSSOP-16;MLX90293LGO-ADM-100;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-90316;melexis.com/ptc-04
-Hall;Linear Hall;Production;MLX90296;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
+Hall;Linear Hall;;MLX90296;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
 Hall;Linear Hall;Production;MLX90296;DFN-4L;MLX90296RLD-AAA-012;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Linear Hall;Production;MLX90296;DFN-4L;MLX90296RLD-AAA-022;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Linear Hall;Production;MLX90296;DFN-4L;MLX90296RLD-AAA-032;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
@@ -529,37 +529,37 @@ Hall;Linear Hall;Production;MLX90296;DFN-4L;MLX90296RLD-AAA-042;Third party;http
 Hall;Linear Hall;Production;MLX90296;DFN-4L;MLX90296RLD-AAA-222;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Linear Hall;Production;MLX90296;DFN-4L;MLX90296RLD-AAA-232;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
 Hall;Linear Hall;Production;MLX90296;DFN-4L;MLX90296RLD-AAF-222;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
-Hall;Linear Hall;Production;MLX91377;;;PTC;https://www.melexis.com/ptc;;;;;;
+Hall;Linear Hall;;MLX91377;;;PTC;https://www.melexis.com/ptc;;;;;;
 Hall;Linear Hall;Production;MLX91377;TSSOP-16;MLX91377GGO-ADB-080;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;melexis.com/ptc-04
 Hall;Linear Hall;Production;MLX91377;TSSOP-16;MLX91377GGO-ADB-010;PTC;https://www.melexis.com/ptc;2;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2028;PTC04-DB-HALL06;melexis.com/ptc-04
-Inductive;Resolver;Production;MLX90510;;;PTC;https://www.melexis.com/ptc;;;;;;
+Inductive;Resolver;;MLX90510;;;PTC;https://www.melexis.com/ptc;;;;;;
 Inductive;Resolver;Production;MLX90510;TSSOP-16;MLX90510GGO-BBA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06|PTC-04-DB-MUPET;melexis.com/ptc-04
 Inductive;Resolver;Production;MLX90510;TSSOP-16;MLX90510GGO-BBA-101;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06|PTC-04-DB-MUPET;melexis.com/ptc-04
 Inductive;Resolver;Production;MLX90510;TSSOP-16;MLX90510GGO-BBA-102;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06|PTC-04-DB-MUPET;melexis.com/ptc-04
-Inductive;Performance;Production;MLX90513;;;PTC;https://www.melexis.com/ptc;;;;;;
+Inductive;Performance;;MLX90513;;;PTC;https://www.melexis.com/ptc;;;;;;
 Inductive;Performance;Production;MLX90513;TSSOP-16;MLX90513GGO-CAA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06|PTC-04-DB-MUPET;melexis.com/ptc-04
 Inductive;Performance;Production;MLX90513;TSSOP-16;MLX90513GGO-CAA-180;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2026;PTC04-DB-HALL06|PTC-04-DB-MUPET;melexis.com/ptc-04
-Inductive;Resolver;Production;MLX90517;;;PTC;https://www.melexis.com/ptc;;;;;;
+Inductive;Resolver;;MLX90517;;;PTC;https://www.melexis.com/ptc;;;;;;
 Inductive;Resolver;Production;MLX90517;TSSOP-16;MLX90517GGO-AAA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-HALL06|PTC-04-DB-MUPET;melexis.com/ptc-04
-Inductive;Performance;Production;MLX90514;;;PTC;https://www.melexis.com/ptc;;;;;;
+Inductive;Performance;;MLX90514;;;PTC;https://www.melexis.com/ptc;;;;;;
 Inductive;Performance;Production;MLX90514;TSSOP-16;MLX90514GGO-AAA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;Only released on PTC-05;
 Inductive;Performance;Production;MLX90514;TSSOP-16;MLX90514GGO-AAA-180;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;Only released on PTC-05;
 Inductive;Performance;Production;MLX90514;TSSOP-16;MLX90514KGO-AAA-150;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;1;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
-Inductive;Encoder;Production;MLX90520;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
+Inductive;Encoder;;MLX90520;;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;;;;;
 Inductive;Encoder;Production;MLX90520;TSSOP-16;MLX90520GGO-ADA-000;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;1;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools
-Pressure Sensor;SMD;Production;MLX90809;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;SMD;;MLX90809;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;SMD;Production;MLX90809;SOIC-16;MLX90809LXG-EAD-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90809;SOIC-16;MLX90809LXG-EAD-003;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90809;SOIC-16;MLX90809LXG-EAD-007;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90809;SOIC-16;MLX90809LXG-EAD-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
-Pressure Sensor;SMD;Production;MLX90821;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;SMD;;MLX90821;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;SMD;Production;MLX90821;SOIC-16;MLX90821LXG-DBA-003;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90821;SOIC-16;MLX90821LXG-DBA-005;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90821;SOIC-16;MLX90821LXG-DBA-006;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90821;SOIC-16;MLX90821LXG-DBA-007;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90821;SOIC-16;MLX90821VXG-DBA-008;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90821;SOIC-16;MLX90821LXG-DBA-100;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
-Pressure Sensor;SMD;Production;MLX90817;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;SMD;;MLX90817;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;SMD;Production;MLX90817;DFN-14;MLX90817LXE-DBG-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90817;DFN-14;MLX90817LXE-DBG-003;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90817;DFN-14;MLX90817LXE-DBH-008;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
@@ -568,51 +568,51 @@ Pressure Sensor;SMD;Production;MLX90817;DFN-14;MLX90817LXE-DBG-012;PTC;https://w
 Pressure Sensor;SMD;Production;MLX90817;DFN-14;MLX90817LXE-DBH-014;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90817;DFN-14;MLX90817LXE-DCG-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90817;DFN-14;MLX90817LXE-DCH-008;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
-Pressure Sensor;SMD;Production;MLX90818;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;SMD;;MLX90818;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;SMD;Production;MLX90818;DFN-14;MLX90818LXE-BBG-015;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90818;DFN-14;MLX90818LXE-BBG-016;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;SMD;Production;MLX90818;DFN-14;MLX90818LXE-BBG-017;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
-Pressure Sensor;Bare die;Production;MLX90819;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;Bare die;;MLX90819;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;Bare die;Production;MLX90819;Bare die;MLX90819LUF-EBA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;Bare die;Production;MLX90819;Bare die;MLX90819LUF-EBB-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
-Pressure Sensor;Bare die;Production;MLX90820;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;Bare die;;MLX90820;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;Bare die;Production;MLX90820;Bare die;MLX90820LUF-EBA-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
 Pressure Sensor;Bare die;Production;MLX90820;Bare die;MLX90820LUF-EBB-000;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-Pressure01;https://www.melexis.com/ptc-04
-Pressure Sensor;PCB-less;Production;MLX90822;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;PCB-less;;MLX90822;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;PCB-less;Production;MLX90822;SMP-7;MLX90822GXP-BAA-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90822;SMP-7;MLX90822GXP-BAB-301;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90822;SMP-7;MLX90822GXP-BAB-302;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90822;SMP-7;MLX90822GXP-BAA-304;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Pressure Sensor;PCB-less;Production;MLX90823;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;PCB-less;;MLX90823;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;PCB-less;Production;MLX90823;SMP-7;MLX90823GXP-BAD-301;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90823;SMP-7;MLX90823GXP-BAF-305;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90823;SMP-7;MLX90823GXP-BAD-306;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90823;SMP-7;MLX90823GXP-BAD-308;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90823;SMP-7;MLX90823GXP-BAF-309;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Pressure Sensor;PCB-less;Production;MLX90824;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;PCB-less;;MLX90824;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;PCB-less;Production;MLX90824;SMP-7;MLX90824GXP-DAC-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90824;SMP-7;MLX90824GXP-DAD-301;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90824;SMP-7;MLX90824GXP-DAD-302;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90824;SMP-7;MLX90824GXP-DAD-305;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90824;SMP-7;MLX90824GXP-DAD-405;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90824;SMP-7;MLX90824GXP-DAD-505;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Pressure Sensor;PCB-less;Production;MLX90825;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;PCB-less;;MLX90825;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;PCB-less;Production;MLX90825;SMP-7;MLX90825GXP-DAD-300;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90825;SMP-7;MLX90825GXP-DAD-302;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90825;SMP-7;MLX90825GXP-DAD-400;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90825;SMP-7;MLX90825GXP-DAD-500;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90825;SMP-7;MLX90825GXP-DAD-404;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;PCB-less;Production;MLX90825;SMP-7;MLX90825GXP-DAD-504;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Pressure Sensor;Triphibian®;Production;MLX90830;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;Triphibian®;;MLX90830;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;Triphibian®;Production;MLX90830;SOIC-16 cavity up;MLX90830-LXZ-BAH-001;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90830;SOIC-16 cavity up;MLX90830-LXZ-BAF-002;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90830;SOIC-16 cavity up;MLX90830-LXZ-BAH-004;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90830;SOIC-16 cavity up;MLX90830-LXZ-BAG-005;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Pressure Sensor;Triphibian®;Production;MLX90833;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;Triphibian®;;MLX90833;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;Triphibian®;Production;MLX90833;SOIC-16 cavity up;MLX90833-LXZ-BAE-007;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90833;SOIC-16 cavity up;MLX90833-LXZ-BAF-008;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90833;SOIC-16 cavity up;MLX90833-LXZ-BAG-010;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
-Pressure Sensor;Triphibian®;Production;MLX90834;;;PTC;https://www.melexis.com/ptc;;;;;;
+Pressure Sensor;Triphibian®;;MLX90834;;;PTC;https://www.melexis.com/ptc;;;;;;
 Pressure Sensor;Triphibian®;Production;MLX90834;SOIC-16 cavity down;MLX90834-LXG-DAH-003;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90834;SOIC-16 cavity down;MLX90834-LXG-DAF-004;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
 Pressure Sensor;Triphibian®;Production;MLX90834;SOIC-16 cavity down;MLX90834-LXG-DAG-005;PTC;https://www.melexis.com/ptc;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;PTC04-DB-HALL06;https://www.melexis.com/ptc-04
