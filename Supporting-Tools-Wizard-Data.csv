@@ -72,8 +72,8 @@ Current sensor;CORELESS EXTERNAL PRIMARY;Development;MLX91235;SOIC-8;MLX91235HDC
 Current sensor;CORELESS EXTERNAL PRIMARY;Development;MLX91235;SOIC-8;MLX91235HDD-BAA-500;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
 Current sensor;CORELESS EXTERNAL PRIMARY;Development;MLX91235;SOIC-8;MLX91235HDD-BAA-300;Third party;https://www.melexis.com/en/tech-info/recommended-third-parties/production-and-development-tools;;-;;;-;
 Current sensor;CONVENTIONAL HALL;;MLX91241;;;PTC;;;;;;;
-Current sensor;CONVENTIONAL HALL;Development;MLX91241;SIP4-VB;MLX91241KVB-ACA-100;PTC;;1;PTC-05-003;;Q1/2027;Only released on PTC-05;
-Current sensor;CONVENTIONAL HALL;Development;MLX91241;SIP4-VB;MLX91241KVB-ACA-001;PTC;;1;PTC-05-003;;Q1/2027;Only released on PTC-05;
+Current sensor;CONVENTIONAL HALL;Development;MLX91241;SIP4-VB;MLX91241KVB-ACA-100;PTC;;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;Only released on PTC-05;
+Current sensor;CONVENTIONAL HALL;Development;MLX91241;SIP4-VB;MLX91241KVB-ACA-001;PTC;;1;PTC-05-003;https://www.melexis.com/ptc-05;Q1/2027;Only released on PTC-05;
 L&S;3-wire;;MLX92232;;;PTC;;;;;;;
 L&S;3-wire;Production;MLX92232;TSOT-3L;MLX92232LSE-AAA-000;PTC;;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
 L&S;3-wire;Production;MLX92232;UA;MLX92232LUA-AAA-000;PTC;;1;PTC-05-003;https://www.melexis.com/ptc-05;Q4/2027;PTC04-DB-922xx;https://www.melexis.com/ptc-04
